@@ -1,52 +1,118 @@
-![Peek 2020-07-09 15-53](https://user-images.githubusercontent.com/7910856/87048834-84abea80-c1fc-11ea-9342-27b96a046ba4.gif)
-<h3 align="center">Data Engineer | Mentor @ <a href='https://udacity.com'>Udacity</a> | Applied ML Enthusiast | Technical Blogger | <a href='https://aws.amazon.com/developer/community/community-builders/'> AWS Community Builder</a></h3>
+<p align="center">
+  <img src="https://github.com/matyo91/matyo91/raw/main/assets/github.gif" alt="Hi, I'm Mathieu 👋 I'm a 🚀 French developer 🚀 I ❤️ Happy Hardcore ❤️">
+</p>
 
-## I little bit about me
+<!--
+How to make this gif ?
 
-🎓 &nbsp;I'm currently working towards an AWS Data Engineering Cert. \
-🌱 &nbsp;I'm on track with learning more about DataOps, MLOps, DevOps and Software Architecture.\
-✍️ &nbsp;In my free time, I enjoy hiking, open-sea swimming and spending time with family.\
-💬 &nbsp;Lets have a Meet or Zoom call, feel free to pick a slot on [Calendly](https://calendly.com/mmphego/30min) to talk with me.\
-✉️ &nbsp;You can drop me an email at mpho@mphomphego.co.za with a subject containing "GitHub: ..."! It will be a pleasure to talk with you!.\
-📄 &nbsp;Check my [now page](https://bit.ly/3Jxtwaw) to get to know me a little better.
+I made my with https://codesandbox.io/s/github-profile-2ijk7
+Then i recorded my screen to gif on Mac with Quicktime  and save result to [assets/github.mov](assets/github.mov)
+This [gist](https://gist.github.com/tskaggs/6394639) help me to create a dedicated command that convert MOV to GIF.
+Type this command `make generate-gif` to generate [assets/github.gif](assets/github.gif)
+-->
 
----
-
-<p  align="center">
-  <img src="https://raw.githubusercontent.com/mmphego/mmphego/master/profile-summary-card-output/default/0-profile-details.svg" alt="github stats"></br>
-  <img src="https://raw.githubusercontent.com/mmphego/mmphego/master/profile-summary-card-output/default/1-repos-per-language.svg">
-  <img src="https://raw.githubusercontent.com/mmphego/mmphego/master/profile-summary-card-output/default/2-most-commit-language.svg"></br></p>
-
-NOTE: This does not indicate my skill level or language proficiency, it's merely a GitHub metric of which languages I have the most code of on GitHub.
-
----
-
-## Latest blog posts
+## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [How To Enforce SQL Code Quality Using SQLFluff, Pre-Commit And GitHub Actions](https://blog.mphomphego.co.za/blog/2024/10/11/How-to-Enforce-SQL-Code-Quality-using-SQLFluff-Pre-Commit-and-GitHub-Actions.html)
-- [How An EC2 Instance Became My Go-To Remote Development Solution Using Terraform](https://blog.mphomphego.co.za/blog/2024/08/18/How-An-EC2-Instance-Became-My-Go-To-Remote-Development-Solution.html)
-- [How To Automate Jira And Confluence Using Python](https://blog.mphomphego.co.za/blog/2024/05/22/How-to-automate-Jira-and-Confluence-using-Python.html)
-- [How To Connect To AWS Athena Using DBeaver Community Edition Via AWS SSO](https://blog.mphomphego.co.za/blog/2023/12/27/How-to-connect-to-AWS-Athena-using-DBeaver-Community-Edition-via-AWS-SSO.html)
-- [How To Verify Data Quality On Tables Landed On AWS Data Lake And Data Warehouse](https://blog.mphomphego.co.za/blog/2023/11/11/How-to-Verify-Data-Quality-on-Tables-Landed-on-AWS-Data-Lake-and-Data-Warehouse.html)
-- [How To Efficiently Extract Tables From MSSQL Server To A Data Lake](https://blog.mphomphego.co.za/blog/2023/08/02/How-to-Efficiently-Extract-Tables-from-MSSQL-Server-to-a-Data-Lake.html)
-- [Managing Jenkins Plugins](https://blog.mphomphego.co.za/blog/2022/06/24/Managing-Jenkins-Plugins.html)
-- [How I Setup Jenkins On Docker Container Using Ansible &lpar;Part 1&rpar;](https://blog.mphomphego.co.za/blog/2022/05/09/How-I-setup-Jenkins-on-Docker-container-using-Ansible-Part-1.html)
-- [How I Setup Jenkins On Docker Container Using Ansible &lpar;Part 2&rpar;](https://blog.mphomphego.co.za/blog/2022/05/09/How-I-setup-Jenkins-on-Docker-container-using-Ansible-Part-2.html)
-- [How I Uninstalled YouTube From Android TV](https://blog.mphomphego.co.za/blog/2022/04/11/How-I-uninstalled-YouTube-from-Android-TV.html)
+- [🔥 Les news tech PHP & IA de la semaine](https://blog.darkwood.com/article/les-news-tech-php-ia-de-la-semaine)
+- [🐘 Why Symfony AI will replace your intern developer](https://blog.darkwood.com/article/why-symfony-ai-will-replace-your-intern-developer)
+- [🔥 Le dancefloor en feu au Tennessee Club de Paris](https://blog.darkwood.com/article/le-dancefloor-en-feu-au-tennessee-club-de-paris)
+- [Je mixe sur Paris au Tennessee Mercredi  30 juillet](https://blog.darkwood.com/article/je-mixe-sur-paris-au-tennessee-mercredi-30-juillet-1-1)
+- [How I generate €10,000/month thanks to Symfony AI](https://blog.darkwood.com/article/how-i-generate-eur10-000-month-thanks-to-symfony-ai)
 <!-- BLOG-POST-LIST:END -->
 
----
-
-## Links
+## :link: Links
 
 <p align="center">
-  <a href="https://blog.mphomphego.co.za/"><img src="https://img.icons8.com/fluent/32/000000/domain.png" alt="darkwood"/></a>
-  <a href= "https://dev.to/mmphego"><img src="https://img.icons8.com/windows/32/000000/dev.png"/></a>
-  <a href="mailto:mpho@mphomphego.co.za"><img src="https://img.icons8.com/color/32/000000/gmail.png" alt="email"/></a>
-  <a href="https://www.linkedin.com/in/mphomphego"><img src="https://img.icons8.com/color/32/000000/linkedin.png" alt="linkedin"/></a>
-  <a href="https://hub.docker.com/u/mmphego"><img src="https://img.icons8.com/color/32/000000/docker.png" alt="docker"/></a>
-  <a href="https://www.youtube.com/c/MphoMphego1?sub_confirmation=1"><img src="https://img.icons8.com/color/32/000000/youtube.png" alt="youtube"/></a>
-  <a href="https://twitter.com/mphomphego"><img src="https://img.icons8.com/color/32/000000/twitter-squared.png" alt="twitter"/></a>
-  <a href= "https://tiktok.com/@mph0.m"><img src="https://img.icons8.com/fluent/32/000000/tiktok.png"/></a>
+  <a href="https://darkwood.com"><img src="https://img.icons8.com/fluent/96/000000/domain.png" alt="darkwood"/></a>
+  <a href="mailto:matyo91@gmail.com"><img src="https://img.icons8.com/color/96/000000/gmail.png" alt="email"/></a>
+  <a href="https://www.linkedin.com/in/mathieu-ledru"><img src="https://img.icons8.com/color/96/000000/linkedin.png" alt="linkedin"/></a>
+  <a href="https://discord.gg/tMDCF8RyvE"><img src="https://img.icons8.com/color/96/000000/discord-logo.png" alt="discord"/></a>
+  <a href="https://twitter.com/matyo91"><img src="https://img.icons8.com/color/96/000000/twitter-squared.png" alt="twitter"/></a>
+  <a href="https://www.youtube.com/user/matyo91"><img src="https://img.icons8.com/color/96/000000/youtube.png" alt="youtube"/></a>
+  <a href="https://www.facebook.com/matyo91"><img src="https://img.icons8.com/color/96/000000/facebook.png" alt="facebook"/></a>
+  <a href="https://www.snapchat.com/add/matyo91"><img src="https://img.icons8.com/color/96/000000/snapchat.png" alt="snapchat"/></a>
+  <a href="https://www.instagram.com/matyo91"><img src="https://img.icons8.com/color/96/000000/instagram-new.png" alt="instagram"/></a>
+  <a href="https://www.reddit.com/user/matyo91"><img src="https://img.icons8.com/color/96/000000/reddit.png" alt="reddit"/></a>
+  <a href="https://www.twitch.tv/matyo91"><img src="https://img.icons8.com/color/96/000000/twitch--v2.png" alt="twitch"/></a>
+  <a href="https://fr.pinterest.com/matyo91"><img src="https://img.icons8.com/color/96/000000/pinterest--v1.png" alt="pinterest"/></a>
+  <a href="https://soundcloud.com/djmatyo91"><img src="https://img.icons8.com/color/96/000000/soundcloud.png" alt="soundcloud"/></a>
+  <a href="https://medium.com/@matyo91"><img src="https://img.icons8.com/color/96/000000/medium-logo.png" alt="medium"/></a>
+  <a href="https://www.mixcloud.com/matyo91"><img src="https://img.icons8.com/windows/96/000000/mixcloud.png" alt="mixcloud"/></a>
+  <a href="https://keybase.io/matyo91"><img src="https://img.icons8.com/windows/96/000000/keybase2.png" alt="keybase"/></a>
+  <a href="https://steamcommunity.com/id/matyo91"><img src="https://img.icons8.com/fluent/96/000000/steam.png" alt="steam"/></a>
+  <a href="https://vk.com/matyo91"><img src="https://img.icons8.com/nolan/96/vk-circled.png" alt="vk"/></a>
+  <a href="https://open.spotify.com/user/matyo91"><img src="https://img.icons8.com/color/96/000000/spotify--v1.png" alt="spotify"/></a>
+  <a href="https://tripadvisor.com/members/matyo91"><img src="https://img.icons8.com/color/96/000000/tripadvisor.png" alt="tripadvisor"/></a>
+  <a href="https://www.bandcamp.com/matyo91"><img src="https://img.icons8.com/nolan/96/bandcamp-button.png" alt="bandcamp"/></a>
+  <a href="https://stackoverflow.com/users/4027349/mathieu-ledru"><img src="https://img.icons8.com/color/96/000000/stackoverflow.png" alt="stackoverflow"/></a>
+  <a href="https://connect.symfony.com/profile/matyo91"><img src="https://img.icons8.com/color/96/000000/symfony.png" alt="symfony"/></a>
+  <a href="https://hub.docker.com/u/matyo91"><img src="https://img.icons8.com/color/96/000000/docker.png" alt="docker"/></a>
+  <a href="mailto:Matyo#2285"><img src="https://img.icons8.com/color/96/000000/battle-net.png" alt="battle.net"/></a>
+  <a href="https://git-stars.com/user/matyo91"><img src="https://img.icons8.com/color/96/000000/star.png" alt="gitstars"/></a>
+  <a href="https://mastodon.social/@matyo91"><img src="https://img.icons8.com/windows/96/mastodon.png" alt="mastodon"/></a>
+  <a href="https://bsky.app/profile/matyo91.bsky.social"><img src="https://img.icons8.com/emoji/96/blue-square-emoji.png" alt="bluesky"/></a>
+  <a href="https://www.tiktok.com/@matyo91_"><img src="https://img.icons8.com/color/96/tiktok.png" alt="tiktok"/></a>
+  <a href="https://www.producthunt.com/@matyo91"><img src="https://img.icons8.com/ios-glyphs/96/product-hunt.png" alt="producthunt"/></a>
+  <a href="https://calendly.com/matyo91"><img src="https://img.icons8.com/ios-glyphs/96/calendar.png" alt="calendly"/></a>
+  <a href="https://www.indiehackers.com/matyo91"><img src="https://img.icons8.com/sf-regular-filled/96/bookmark.png" alt="indiehackers"/></a>
+  <a href="https://dev.to/matyo91"><img src="https://img.icons8.com/windows/96/dev.png" alt="devto"/></a>
+  <a href="https://webflow.com/@matyo91"><img src="https://img.icons8.com/color/96/webflow.png" alt="webflow"/></a>
+  <a href="https://www.polywork.com/matyo91"><img src="https://img.icons8.com/fluency-systems-filled/96/add-bookmark.png" alt="polywork"/></a>
+  <a href="https://opensea.io/matyo91"><img src="https://img.icons8.com/color/96/opensea.png" alt="opensea"/></a>
+  <a href="https://huggingface.co/matyo91"><img src="https://img.icons8.com/emoji/96/hugging-face.png" alt="huggingface"/></a>
+  <a href="https://speakerdeck.com/matyo91"><img src="https://img.icons8.com/windows/96/speaker-deck.png" alt="huggingface"/></a>
+  <a href="https://www.chess.com/member/matyo91"><img src="https://img.icons8.com/color/96/knight.png" alt="chess"/></a>
+  <a href="mailto:@matyo91:matrix.org"><img src="https://img.icons8.com/ios/96/matrix-logo.png" alt="matrix"/></a>
 </p>
+
+Icons by [https://icons8.com](https://icons8.com)
+
+## :wave: Mentions
+
+Many thanks from people that referenced this repository here.
+
+<p align="center">
+<!-- MENTIONS-LIST:START -->
+<a href="https://github.com/18-RAJAT/18-RAJAT"><img src="https://github.com/18-RAJAT.png?size=96" alt="18-RAJAT" width="96px" height="96px" /></a>
+<a href="https://github.com/1998-sys/1998-sys"><img src="https://github.com/1998-sys.png?size=96" alt="1998-sys" width="96px" height="96px" /></a>
+<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme"><img src="https://github.com/abhisheknaiidu.png?size=96" alt="abhisheknaiidu" width="96px" height="96px" /></a>
+<a href="https://github.com/alvaroreis/alvaroreis"><img src="https://github.com/alvaroreis.png?size=96" alt="alvaroreis" width="96px" height="96px" /></a>
+<a href="https://github.com/Andherline/Andherline"><img src="https://github.com/Andherline.png?size=96" alt="Andherline" width="96px" height="96px" /></a>
+<a href="https://github.com/babboe1/babboe1"><img src="https://github.com/babboe1.png?size=96" alt="babboe1" width="96px" height="96px" /></a>
+<a href="https://github.com/BrnCode/BrnCode"><img src="https://github.com/BrnCode.png?size=96" alt="BrnCode" width="96px" height="96px" /></a>
+<a href="https://github.com/Correia-jpv/fucking-awesome-github-profile-readme"><img src="https://github.com/Correia-jpv.png?size=96" alt="Correia-jpv" width="96px" height="96px" /></a>
+<a href="https://github.com/DhenSouza/DhenSouza"><img src="https://github.com/DhenSouza.png?size=96" alt="DhenSouza" width="96px" height="96px" /></a>
+<a href="https://github.com/EvanioLima/EvanioLima"><img src="https://github.com/EvanioLima.png?size=96" alt="EvanioLima" width="96px" height="96px" /></a>
+<a href="https://github.com/Fernanda-Dantas/Fernanda-Dantas"><img src="https://github.com/Fernanda-Dantas.png?size=96" alt="Fernanda-Dantas" width="96px" height="96px" /></a>
+<a href="https://github.com/girishmallya123/girishmallya123"><img src="https://github.com/girishmallya123.png?size=96" alt="girishmallya123" width="96px" height="96px" /></a>
+<a href="https://github.com/gustavocargc/gustavocargc"><img src="https://github.com/gustavocargc.png?size=96" alt="gustavocargc" width="96px" height="96px" /></a>
+<a href="https://github.com/iurygoulart23/iurygoulart23"><img src="https://github.com/iurygoulart23.png?size=96" alt="iurygoulart23" width="96px" height="96px" /></a>
+<a href="https://github.com/IzabellaSouza/IzabellaSouza"><img src="https://github.com/IzabellaSouza.png?size=96" alt="IzabellaSouza" width="96px" height="96px" /></a>
+<a href="https://github.com/jpazv/jpazv"><img src="https://github.com/jpazv.png?size=96" alt="jpazv" width="96px" height="96px" /></a>
+<a href="https://www.youtube.com/watch?v=9RZblj1uQ_0&t=2715s"><img src="https://github.com/kterra.png?size=96" alt="kterra" width="96px" height="96px" /></a>
+<a href="https://github.com/Lima-Paloma/Lima-Paloma"><img src="https://github.com/Lima-Paloma.png?size=96" alt="Lima-Paloma" width="96px" height="96px" /></a>
+<a href="https://github.com/Mayborg121"><img src="https://github.com/Mayborg121.png?size=96" alt="Mayborg121" width="96px" height="96px" /></a>
+<a href="https://github.com/mdLn1/mdLn1"><img src="https://github.com/mdLn1.png?size=96" alt="mdLn1" width="96px" height="96px" /></a>
+<a href="https://github.com/minoveaz/github-perfil-readme-asombrosos"><img src="https://github.com/minoveaz.png?size=96" alt="minoveaz" width="96px" height="96px" /></a>
+<a href="https://github.com/mmart8997/mmart8997"><img src="https://github.com/mmart8997.png?size=96" alt="mmart8997" width="96px" height="96px" /></a>
+<a href="https://github.com/nivea-dantas/nivea-dantas"><img src="https://github.com/nivea-dantas.png?size=96" alt="nivea-dantas" width="96px" height="96px" /></a>
+<a href="https://github.com/PamelaRondina/step-by-step"><img src="https://github.com/PamelaRondina.png?size=96" alt="PamelaRondina" width="96px" height="96px" /></a>
+<a href="https://github.com/Parafernalha/Parafernalha"><img src="https://github.com/Parafernalha.png?size=96" alt="Parafernalha" width="96px" height="96px" /></a>
+<a href="https://github.com/pmrjayawardena"><img src="https://github.com/pmrjayawardena.png?size=96" alt="pmrjayawardena" width="96px" height="96px" /></a>
+<a href="https://github.com/RaFrancelino/RaFrancelino"><img src="https://github.com/RaFrancelino.png?size=96" alt="RaFrancelino" width="96px" height="96px" /></a>
+<a href="https://github.com/RahulParajuli/RahulParajuli"><img src="https://github.com/RahulParajuli.png?size=96" alt="RahulParajuli" width="96px" height="96px" /></a>
+<a href="https://github.com/ronaldocosta1/ronaldocosta1"><img src="https://github.com/ronaldocosta1.png?size=96" alt="ronaldocosta1" width="96px" height="96px" /></a>
+<a href="https://github.com/SabrinaLameiras"><img src="https://github.com/SabrinaLameiras.png?size=96" alt="SabrinaLameiras" width="96px" height="96px" /></a>
+<a href="https://github.com/senthilvs7/senthilvs7"><img src="https://github.com/senthilvs7.png?size=96" alt="senthilvs7" width="96px" height="96px" /></a>
+<a href="https://github.com/shawaizhaider"><img src="https://github.com/shawaizhaider.png?size=96" alt="shawaizhaider" width="96px" height="96px" /></a>
+<a href="https://github.com/sisyphusisstillcarrying"><img src="https://github.com/sisyphusisstillcarrying.png?size=96" alt="sisyphusisstillcarrying" width="96px" height="96px" /></a>
+<a href="https://github.com/Thaisramos13/Thaisramos13"><img src="https://github.com/Thaisramos13.png?size=96" alt="Thaisramos13" width="96px" height="96px" /></a>
+<a href="https://github.com/vagnereis/vagnereis"><img src="https://github.com/vagnereis.png?size=96" alt="vagnereis" width="96px" height="96px" /></a>
+<a href="https://github.com/vngabriel/vngabriel"><img src="https://github.com/vngabriel.png?size=96" alt="vngabriel" width="96px" height="96px" /></a>
+<a href="https://github.com/Wendel-Andrade/Wendel-Andrade"><img src="https://github.com/Wendel-Andrade.png?size=96" alt="Wendel-Andrade" width="96px" height="96px" /></a>
+<a href="https://github.com/zacBkh/zacBkh"><img src="https://github.com/zacBkh.png?size=96" alt="zacBkh" width="96px" height="96px" /></a>
+<!-- MENTIONS-LIST:END -->
+</p>
+
+Don't see your link ? Then create an [issue](https://github.com/matyo91/matyo91/issues/new?assignees=matyo91&labels=documentation&template=add_mention.md&title=Add%20a%20new%20mention%20to%20README.md)
